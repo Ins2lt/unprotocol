@@ -1,0 +1,2369 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>unprotocol | Portfolio</title>
+  <meta name="description" content="Портфолио unprotocol: игровые клиенты, оверлеи и спуфер (Minecraft, CS2, ROB RUN, Standoff 2, Dota 2), реверс и кряки лоадеров (PUBG Mobile, Infernal Loader), канал 100K, свой цифровой магазин Lore AI, боты и утилиты.">
+  <meta name="theme-color" content="#09080d">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ins2lt.github.io/unprotocol/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="unprotocol | Portfolio">
+  <meta property="og:description" content="Игровые клиенты и оверлеи (Minecraft, CS2, ROB RUN, Standoff 2, Dota 2), реверс лоадеров (PUBG Mobile, Infernal Loader), канал 100K, свой цифровой магазин Lore AI и боты.">
+  <meta property="og:image" content="https://ins2lt.github.io/unprotocol/assets/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="unprotocol | Portfolio">
+  <meta name="twitter:description" content="Игровые клиенты, оверлеи, спуфер, реверс лоадеров (PUBG Mobile, Infernal Loader, Standoff 2), свой магазин и боты.">
+  <meta name="twitter:image" content="https://ins2lt.github.io/unprotocol/assets/og-cover.jpg">
+  <link rel="icon" type="image/png" href="assets/cube-icon.png">
+  <link rel="apple-touch-icon" href="assets/cube-icon.png">
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/Inter-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Space Grotesk";
+      src: url("assets/fonts/SpaceGrotesk-Variable.ttf") format("truetype");
+      font-weight: 300 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("assets/fonts/JetBrainsMono-Regular.woff2") format("woff2");
+      font-weight: 400 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("assets/fonts/JetBrainsMono-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: dark;
+      --bg-void: #09080d;
+      --bg-obsidian: #100f16;
+      --bg-panel: #14131c;
+      --bg-card: #171622;
+      --bg-card-hover: #1d1b2a;
+      --bg-deep: #0c0b12;
+
+      --border-subtle: rgba(255, 255, 255, 0.072);
+      --border-strong: rgba(255, 255, 255, 0.14);
+      --border-violet: rgba(158, 108, 255, 0.48);
+      --border-gold: rgba(242, 198, 94, 0.42);
+      --border-emerald: rgba(16, 212, 120, 0.42);
+      --border-cyan: rgba(56, 206, 255, 0.44);
+      --border-blue: rgba(96, 148, 255, 0.44);
+
+      --text-white: #f7f6fb;
+      --text-bright: #e7e3f3;
+      --text-body: #a19ab4;
+      --text-muted: #6c6680;
+
+      --violet: #7b46ff;
+      --violet-bright: #a678ff;
+      --violet-neon: #c490ff;
+      --gold: #f0c259;
+      --gold-soft: #f7dc92;
+      --emerald: #10d478;
+      --emerald-bright: #5dffd0;
+      --cyan: #38ceff;
+      --blue: #6094ff;
+
+      --radius-2xl: 22px;
+      --radius-xl: 18px;
+      --radius-lg: 15px;
+      --radius-md: 11px;
+      --radius-sm: 8px;
+
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 16px 38px rgba(0, 0, 0, 0.52);
+      --shadow-elevated: inset 0 1px 0 rgba(255, 255, 255, 0.095), 0 26px 60px rgba(0, 0, 0, 0.72);
+
+      --display: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font: 400 15px/1.62 var(--sans);
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      background: var(--bg-void);
+      color: var(--text-white);
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      padding-top: 68px;
+      min-height: 100vh;
+      background-color: var(--bg-void);
+      background-image:
+        radial-gradient(ellipse 72% 40% at 50% -6%, rgba(123, 70, 255, 0.17), transparent 68%),
+        radial-gradient(ellipse 44% 32% at 92% 18%, rgba(56, 206, 255, 0.07), transparent 64%),
+        radial-gradient(ellipse 46% 36% at 8% 72%, rgba(123, 70, 255, 0.06), transparent 65%),
+        radial-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+      color: var(--text-white);
+      overflow-x: clip;
+    }
+
+    /* Ambient Drifting Aurora Orbs */
+    .ambient-layer {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: 0.20;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: 480px;
+      height: 480px;
+      top: -140px;
+      left: -100px;
+      background: radial-gradient(circle, rgba(123, 70, 255, 0.85), transparent 70%);
+      animation: driftA 20s ease-in-out infinite alternate;
+    }
+
+    .orb-2 {
+      width: 420px;
+      height: 420px;
+      top: 24%;
+      right: -140px;
+      background: radial-gradient(circle, rgba(56, 206, 255, 0.58), transparent 70%);
+      animation: driftB 24s ease-in-out infinite alternate;
+    }
+
+    .orb-3 {
+      width: 380px;
+      height: 380px;
+      bottom: -110px;
+      left: 34%;
+      background: radial-gradient(circle, rgba(158, 108, 255, 0.45), transparent 70%);
+      animation: driftA 26s ease-in-out infinite alternate-reverse;
+    }
+
+    @keyframes driftA {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(60px, 40px, 0) scale(1.12); }
+    }
+
+    @keyframes driftB {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-55px, 50px, 0) scale(1.08); }
+    }
+
+    @keyframes cardPop {
+      from { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.992); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    :focus-visible {
+      outline: 2px solid var(--violet-bright);
+      outline-offset: 2px;
+    }
+
+    /* Interactive Aurora Canvas */
+    #aurora-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.42;
+    }
+
+    /* Top Scroll Progress Line */
+    .scroll-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      z-index: 120;
+      background: linear-gradient(90deg, var(--violet), var(--cyan));
+      box-shadow: 0 0 12px rgba(166, 120, 255, 0.80);
+      transition: width 0.08s linear;
+    }
+
+    /* Keyframes */
+    @keyframes pulseDot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 212, 120, 0.70); transform: scale(1); }
+      50% { box-shadow: 0 0 0 8px rgba(16, 212, 120, 0); transform: scale(1.08); }
+    }
+
+    @keyframes floatCrest {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(0, -4px, 0); }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-140%) skewX(-20deg); }
+      100% { transform: translateX(260%) skewX(-20deg); }
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @keyframes prismAura {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 0.9; transform: scale(1.05); }
+    }
+
+    /* Fixed Glass Header */
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 90;
+      height: 68px;
+      padding: 0 clamp(16px, 3vw, 34px);
+      background: rgba(10, 9, 15, 0.82);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.075);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid rgba(166, 120, 255, 0.36);
+      box-shadow: 0 0 18px rgba(123, 70, 255, 0.32);
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: "Space Grotesk", var(--display);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--text-white);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-link {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-body);
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      transition: color 0.18s var(--ease), background 0.18s var(--ease);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--text-white);
+      background: rgba(166, 120, 255, 0.12);
+    }
+
+    .nav-link.active {
+      box-shadow: inset 0 0 0 1px rgba(166, 120, 255, 0.30);
+    }
+
+    .top-cta {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 11px;
+      font-size: 13.5px;
+      font-weight: 650;
+      color: #fff;
+      background: linear-gradient(135deg, var(--violet), #5b32e6);
+      border: 1px solid rgba(192, 132, 252, 0.48);
+      box-shadow: 0 0 24px rgba(126, 73, 255, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+      white-space: nowrap;
+    }
+
+    .top-cta::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      transform: translateX(-160%) skewX(-20deg);
+    }
+
+    .top-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 34px rgba(126, 73, 255, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    }
+
+    .top-cta:hover::after {
+      animation: shimmerSweep 0.9s var(--ease);
+    }
+
+    /* Main Container */
+    .shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 46px clamp(16px, 3vw, 28px) 96px;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 42px;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--text-bright);
+      margin-bottom: 20px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--emerald);
+      animation: pulseDot 2.2s infinite;
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-family: var(--display);
+      font-size: clamp(32px, 4.8vw, 52px);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+    }
+
+    .grad-text {
+      background: linear-gradient(120deg, #ffffff 12%, #d5c0ff 56%, #7de2ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-desc {
+      margin: 0 0 26px;
+      font-size: 15.5px;
+      line-height: 1.68;
+      color: var(--text-body);
+      max-width: 590px;
+    }
+
+    .tg-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tg-btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: var(--radius-md);
+      background: rgba(21, 19, 31, 0.92);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+      font-family: var(--mono);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-white);
+      transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+    }
+
+    .tg-btn.primary {
+      background: linear-gradient(135deg, var(--violet), #5530e0);
+      border-color: rgba(196, 144, 255, 0.55);
+      box-shadow: 0 10px 28px rgba(123, 70, 255, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+
+    .tg-btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 42%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+      transform: translateX(-160%) skewX(-20deg);
+    }
+
+    .tg-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--violet-bright);
+      box-shadow: 0 14px 36px rgba(126, 73, 255, 0.32);
+    }
+
+    .tg-btn:hover::after {
+      animation: shimmerSweep 0.85s var(--ease);
+    }
+
+    .tg-icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .tg-tag-hint {
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.72);
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* 3D Tilting Obsidian Prism Showcase */
+    .prism-stage {
+      perspective: 1100px;
+    }
+
+    .prism-card {
+      position: relative;
+      border-radius: var(--radius-2xl);
+      background: linear-gradient(165deg, rgba(28, 25, 42, 0.92), rgba(13, 12, 19, 0.97));
+      border: 1px solid var(--border-violet);
+      box-shadow: var(--shadow-elevated), 0 0 60px rgba(126, 73, 255, 0.18);
+      padding: 20px;
+      overflow: hidden;
+      transform-style: preserve-3d;
+      transition: transform 0.18s ease-out, box-shadow 0.25s var(--ease);
+    }
+
+    .prism-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 30%), rgba(166, 120, 255, 0.22), transparent 65%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .prism-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 14%;
+      right: 14%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--violet-neon), var(--cyan), transparent);
+      box-shadow: 0 0 18px rgba(166, 120, 255, 0.9);
+    }
+
+    .prism-media {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: #06060a;
+      margin-bottom: 16px;
+      cursor: zoom-in;
+    }
+
+    .prism-media img {
+      display: block;
+      width: 100%;
+      height: 245px;
+      object-fit: cover;
+      transition: transform 0.55s var(--ease);
+    }
+
+    .prism-card:hover .prism-media img {
+      transform: scale(1.045);
+    }
+
+    .prism-media-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 45%, rgba(126, 73, 255, 0.16), transparent 62%);
+      mix-blend-mode: screen;
+      animation: prismAura 4s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .prism-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(10, 9, 14, 0.78);
+      border: 1px solid rgba(192, 132, 252, 0.45);
+      backdrop-filter: blur(10px);
+      color: var(--text-bright);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .metric {
+      background: rgba(10, 9, 15, 0.76);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 11px 13px;
+    }
+
+    .metric-val {
+      font-family: "Space Grotesk", var(--display);
+      font-variant-numeric: tabular-nums;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.12;
+      color: var(--text-white);
+    }
+
+    .metric-val.v-violet { color: var(--violet-neon); }
+    .metric-val.v-gold { color: var(--text-white); }
+    .metric-val.v-cyan { color: var(--cyan); }
+    .metric-val.v-emerald { color: var(--emerald-bright); }
+
+    .metric-label {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Smooth Infinite Marquee Ticker */
+    .marquee-wrap {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      background: rgba(17, 16, 23, 0.68);
+      padding: 13px 0;
+      margin: 0 0 56px;
+      mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      gap: 28px;
+      animation: marqueeScroll 32s linear infinite;
+    }
+
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-body);
+      white-space: nowrap;
+    }
+
+    .marquee-sep {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--violet-bright);
+      box-shadow: 0 0 10px var(--violet-bright);
+    }
+
+    /* Section Headings */
+    section {
+      margin-bottom: 64px;
+      scroll-margin-top: 92px;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .sec-kicker {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--violet-bright);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(23px, 3vw, 30px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Top-Lit Rarity Cards (Staff Value) */
+    .staff-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .rarity-card {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(175deg, rgba(27, 24, 39, 0.92), rgba(16, 14, 24, 0.96));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+
+    .rarity-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), var(--spot, rgba(166, 120, 255, 0.14)), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    .rarity-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 16%;
+      right: 16%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--rim, var(--violet-bright)), transparent);
+      opacity: 0.78;
+    }
+
+    .rarity-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--rim-border, var(--border-violet));
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .rarity-card:hover::before {
+      opacity: 1;
+    }
+
+    .r-violet { --rim: var(--violet-neon); --rim-border: var(--border-violet); --spot: rgba(166, 120, 255, 0.16); }
+    .r-gold { --rim: var(--gold); --rim-border: var(--border-gold); --spot: rgba(255, 198, 45, 0.13); }
+    .r-cyan { --rim: var(--cyan); --rim-border: var(--border-cyan); --spot: rgba(42, 208, 255, 0.14); }
+    .r-emerald { --rim: var(--emerald); --rim-border: var(--border-emerald); --spot: rgba(16, 212, 120, 0.14); }
+    .r-blue { --rim: var(--blue); --rim-border: var(--border-blue); --spot: rgba(88, 150, 255, 0.15); }
+
+    .staff-num {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: var(--rim, var(--violet-bright));
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .rarity-card h3 {
+      margin: 0 0 8px;
+      font-family: var(--display);
+      font-size: 17.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-white);
+    }
+
+    .rarity-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-body);
+    }
+
+    /* Filter Pills */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(22, 20, 31, 0.9);
+      color: var(--text-body);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-family: var(--sans);
+      font-size: 13.5px;
+      font-weight: 550;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .filter-count {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
+    .filter-btn.active .filter-count {
+      color: var(--text-white);
+      background: rgba(166, 120, 255, 0.28);
+    }
+
+    .filter-btn:hover {
+      color: var(--text-white);
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+
+    .filter-btn.active {
+      color: var(--text-white);
+      background: linear-gradient(135deg, rgba(126, 73, 255, 0.28), rgba(42, 208, 255, 0.16));
+      border-color: var(--border-violet);
+      box-shadow: 0 0 22px rgba(126, 73, 255, 0.24);
+    }
+
+    /* Project Dossier Cards */
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .proj-card {
+      padding: 26px;
+    }
+
+    .proj-card.hidden {
+      display: none;
+    }
+
+    .proj-card.pop {
+      animation: cardPop 0.32s var(--ease) both;
+    }
+
+    .proj-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .proj-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .proj-rarity {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--rim, var(--violet-neon));
+    }
+
+    .proj-rarity-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--rim, var(--violet-neon));
+      box-shadow: 0 0 10px var(--rim, var(--violet-neon));
+    }
+
+    .proj-head h3 {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(19px, 2.4vw, 23px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .proj-stat-pill {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-bright);
+      background: rgba(10, 9, 15, 0.78);
+      border: 1px solid var(--border-strong);
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .proj-summary {
+      margin: 0 0 14px;
+      font-size: 15px;
+      color: var(--text-body);
+    }
+
+    .fact-list {
+      margin: 0 0 14px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+    }
+
+    .fact-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 14.5px;
+      color: var(--text-body);
+    }
+
+    .fact-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 2px;
+      background: var(--rim, var(--violet-bright));
+      opacity: 0.85;
+    }
+
+    .fact-list strong {
+      color: var(--text-white);
+      font-weight: 600;
+    }
+
+    /* Expandable Deep-Dive Technical Drawer */
+    .deep-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(10, 9, 15, 0.72);
+      border: 1px solid var(--border-strong);
+      color: var(--text-bright);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .deep-toggle:hover {
+      border-color: var(--rim-border, var(--border-violet));
+      background: rgba(126, 73, 255, 0.12);
+    }
+
+    .deep-toggle .chev {
+      display: inline-block;
+      transition: transform 0.25s var(--ease);
+    }
+
+    .deep-toggle[aria-expanded="true"] .chev {
+      transform: rotate(180deg);
+    }
+
+    .deep-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s var(--ease), margin-top 0.35s var(--ease);
+      margin-top: 0;
+    }
+
+    .deep-panel.open {
+      grid-template-rows: 1fr;
+      margin-top: 14px;
+    }
+
+    .deep-inner {
+      overflow: hidden;
+    }
+
+    .deep-box {
+      background: rgba(10, 9, 14, 0.78);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .mod-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+
+    .mod-col {
+      background: rgba(22, 20, 31, 0.72);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .mod-col-title {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--rim, var(--violet-neon));
+      margin-bottom: 6px;
+    }
+
+    .mod-col-body {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-body);
+    }
+
+    /* Screenshots Gallery Inside Cards */
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .shot-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #08070c;
+      cursor: zoom-in;
+      text-align: left;
+      transition: transform 0.22s var(--ease), border-color 0.22s var(--ease), box-shadow 0.22s var(--ease);
+    }
+
+    .shot-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--rim-border, var(--border-violet));
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    .shot-btn img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .shots.single .shot-btn img {
+      height: auto;
+      max-height: 490px;
+      object-fit: contain;
+      background: #07060c;
+    }
+
+    .shot-cap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      color: var(--text-body);
+      background: rgba(15, 14, 22, 0.95);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .shot-cap span:last-child {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--violet-bright);
+    }
+
+    /* Tech Tags */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 16px;
+    }
+
+    .tag {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-bright);
+      background: rgba(11, 10, 17, 0.85);
+      border: 1px solid var(--border-subtle);
+      padding: 4px 10px;
+      border-radius: 7px;
+    }
+
+    /* Stack Matrix */
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    /* Contact Hub */
+    .contact-hub {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-2xl);
+      background: linear-gradient(155deg, rgba(31, 24, 52, 0.92), rgba(14, 13, 21, 0.97));
+      border: 1px solid var(--border-violet);
+      box-shadow: var(--shadow-elevated), 0 0 60px rgba(126, 73, 255, 0.16);
+      padding: 30px;
+    }
+
+    .contact-hub::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 12%;
+      right: 12%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--violet-neon), var(--cyan), var(--gold), transparent);
+    }
+
+    .contact-hub h2 {
+      margin-bottom: 8px;
+    }
+
+    .contact-hub p {
+      margin: 0 0 22px;
+      color: var(--text-body);
+      max-width: 660px;
+    }
+
+    .tg-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .tg-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(10, 9, 15, 0.78);
+      border: 1px solid var(--border-strong);
+      transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+    }
+
+    .tg-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--violet-bright);
+      box-shadow: 0 12px 30px rgba(126, 73, 255, 0.28);
+    }
+
+    .tg-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .tg-card-handle {
+      font-family: var(--mono);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tg-card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    .tg-card-action {
+      font-size: 12.5px;
+      color: var(--cyan);
+    }
+
+    .copy-mini {
+      appearance: none;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-body);
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      padding: 4px 9px;
+      font-family: var(--mono);
+      font-size: 11px;
+      cursor: pointer;
+      transition: all 0.18s var(--ease);
+    }
+
+    .copy-mini:hover {
+      color: var(--text-white);
+      border-color: var(--border-violet);
+      background: rgba(126, 73, 255, 0.18);
+    }
+
+    /* Floating Back-To-Top & Toast */
+    .to-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 80;
+      width: 42px;
+      height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border-radius: 12px;
+      background: rgba(18, 17, 27, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(166, 120, 255, 0.36);
+      color: var(--text-white);
+      font-size: 17px;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      transform: translate3d(0, 12px, 0);
+      pointer-events: none;
+      transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), border-color 0.2s ease;
+    }
+
+    .to-top:hover {
+      border-color: var(--violet-neon);
+    }
+
+    .to-top.show {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      pointer-events: auto;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      transform: translate3d(-50%, 16px, 0);
+      z-index: 1000;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: rgba(16, 212, 120, 0.16);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(16, 212, 120, 0.52);
+      color: var(--emerald-bright);
+      font-family: var(--mono);
+      font-size: 13px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s var(--ease), transform 0.22s var(--ease);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate3d(-50%, 0, 0);
+    }
+
+    footer {
+      margin-top: 42px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 5, 10, 0.92);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 999;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      max-width: 1160px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 14px;
+      border: 1px solid var(--border-violet);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.85);
+      background: #000;
+    }
+
+    .lightbox-cap {
+      font-size: 13.5px;
+      color: var(--text-body);
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 20px;
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(16, 15, 23, 0.88);
+      color: var(--text-white);
+      font-size: 22px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
+    }
+
+    .lightbox-close:hover {
+      border-color: var(--violet-bright);
+      background: rgba(123, 70, 255, 0.22);
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .tg-cards { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 680px) {
+      body { padding-top: 62px; }
+      .staff-grid, .stack-grid { grid-template-columns: 1fr; }
+      .proj-card { padding: 18px; }
+      .contact-hub { padding: 20px; }
+      .topbar { padding: 0 14px; min-height: 62px; gap: 10px; }
+      .brand { gap: 9px; }
+      .brand-logo { width: 34px; height: 34px; border-radius: 9px; }
+      .brand-name { font-size: 14px; gap: 6px; }
+      .top-cta { padding: 8px 12px; font-size: 12.5px; }
+      .status-chip { border-radius: 14px; line-height: 1.35; }
+      .shell { padding: 28px 14px 76px; }
+      .marquee-wrap { margin-bottom: 40px; }
+      .to-top { right: 14px; bottom: 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-bar" id="scroll-bar"></div>
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <canvas id="aurora-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="assets/cube-icon.png" alt="Logo">
+      <span class="brand-name">UNPROTOCOL</span>
+    </a>
+    <nav class="nav-links" aria-label="Навигация">
+      <a class="nav-link" href="#skills">Что умею</a>
+      <a class="nav-link" href="#projects">Проекты</a>
+      <a class="nav-link" href="#stack">Стек</a>
+      <a class="nav-link" href="#contacts">Контакты</a>
+    </nav>
+    <a class="top-cta" href="https://t.me/unprotocol" target="_blank" rel="noopener">
+      <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9l3.2-14.8zM9.2 13.1l9.2-5.8-7.4 7.3-.3 3.1-1.3-4.1-.2-.5z"/></svg>
+      @unprotocol
+    </a>
+  </header>
+
+  <main class="shell" id="top">
+    <section class="hero">
+      <div class="reveal in">
+        <div class="status-chip">
+          <span class="status-dot"></span>
+          Открыт к проектам и работе в команде
+        </div>
+        <h1>
+          Реальный опыт:<br>
+          <span class="grad-text">софты, клиенты, магазин и порядок</span>
+        </h1>
+        <p class="hero-desc">
+          Собрал здесь всё, что делал руками: игровые клиенты, оверлеи и спуфер под Minecraft, CS2, ROB RUN, Standoff 2 и Dota 2, реверс и кряки лоадеров (PUBG Mobile, Infernal Loader, Standoff 2), свой цифровой магазин с API-шлюзом и автовыдачей на FunPay, саппорт Norki, канал по Standoff 2 с роликом на 100K просмотров и переливом в ТГ, личные джейлбрейки, ботов и утилиты. Без воды и выдумок, всё реально работает.
+        </p>
+
+        <div class="tg-row">
+          <a class="tg-btn primary" href="https://t.me/unprotocol" target="_blank" rel="noopener">
+            <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9l3.2-14.8zM9.2 13.1l9.2-5.8-7.4 7.3-.3 3.1-1.3-4.1-.2-.5z"/></svg>
+            @unprotocol
+          </a>
+          <a class="tg-btn" href="https://t.me/botnetkid" target="_blank" rel="noopener">
+            <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9l3.2-14.8zM9.2 13.1l9.2-5.8-7.4 7.3-.3 3.1-1.3-4.1-.2-.5z"/></svg>
+            @botnetkid
+          </a>
+          <a class="tg-btn" href="https://t.me/unitedcigar" target="_blank" rel="noopener">
+            <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9l3.2-14.8zM9.2 13.1l9.2-5.8-7.4 7.3-.3 3.1-1.3-4.1-.2-.5z"/></svg>
+            @unitedcigar
+          </a>
+        </div>
+      </div>
+
+      <div class="prism-stage reveal in">
+        <div class="prism-card" id="hero-prism">
+          <div class="prism-media shot-trigger" role="button" tabindex="0" aria-label="Увеличить превью Lore AI Prism" data-src="assets/prism-cube.jpg" data-caption="Визуальный стиль Lore AI / Pulsarov Store">
+            <img src="assets/prism-cube.jpg" alt="Lore AI Prism" fetchpriority="high" decoding="async">
+            <div class="prism-media-glow"></div>
+            <div class="prism-badge">UNPROTOCOL // 2026</div>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric">
+              <div class="metric-val v-violet" data-count="68">68</div>
+              <div class="metric-label">модулей в MC-клиенте</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val v-gold" data-count="130" data-suffix="+">130+</div>
+              <div class="metric-label">автотестов в CS2</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val v-cyan" data-count="6">6</div>
+              <div class="metric-label">игр в практике</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val v-emerald" data-count="100" data-suffix="K">100K</div>
+              <div class="metric-label">топ-ролик на канале</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-sep"></span>Minecraft 1.19.2 Forge</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>CS2 NYX Studio C++20</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>ROB RUN Overlay &amp; Spoofer</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>PUBG Mobile &amp; Loader Reversing</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Standoff 2 ARM64 &amp; Unity</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Dota 2 Schema Analysis</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Ed25519 HWID Licensing</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Lore AI FastAPI Gateway</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>LLM Red-Teaming &amp; Jailbreaks</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Standoff 2 Channel 100K+ Views</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Norki Soft Support</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>FunPay Auto-Sync Daemon</span>
+
+        <span class="marquee-item"><span class="marquee-sep"></span>Minecraft 1.19.2 Forge</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>CS2 NYX Studio C++20</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>ROB RUN Overlay &amp; Spoofer</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>PUBG Mobile &amp; Loader Reversing</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Standoff 2 ARM64 &amp; Unity</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Dota 2 Schema Analysis</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Ed25519 HWID Licensing</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Lore AI FastAPI Gateway</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>LLM Red-Teaming &amp; Jailbreaks</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Standoff 2 Channel 100K+ Views</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>Norki Soft Support</span>
+        <span class="marquee-item"><span class="marquee-sep"></span>FunPay Auto-Sync Daemon</span>
+      </div>
+    </div>
+
+    <section id="skills">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">01 / Overview</div>
+          <h2>Чем могу быть полезен проекту</h2>
+        </div>
+      </div>
+
+      <div class="staff-grid">
+        <div class="rarity-card r-violet reveal">
+          <div class="staff-num">01 / Порядок</div>
+          <h3>Работа по фактам и логам</h3>
+          <p>Привык проверять результат по логам, тестам и понятным чек-листам. Писал инструкции для покупателей, разборы багов и отчёты проверок. Легко выстраиваю рабочие процессы и помогаю людям влиться в задачи без путаницы.</p>
+        </div>
+        <div class="rarity-card r-gold reveal">
+          <div class="staff-num">02 / Саппорт и медиа</div>
+          <h3>Живой опыт поддержки, магазина и трафика</h3>
+          <p>Саппортил софт от Norki, вёл свой цифровой магазин и канал по Standoff 2 с роликом на 100K просмотров и переливом в ТГ. Разбирал тикеты, проблемы с запуском, спорные заказы и возвраты. Спокойно общаюсь в чате и войсе.</p>
+        </div>
+        <div class="rarity-card r-cyan reveal">
+          <div class="staff-num">03 / Игры и реверс</div>
+          <h3>Знаю читы, лоадеры и защиты изнутри</h3>
+          <p>Сам собирал клиенты, оверлеи, лоадеры и спуферы, разбирал и крякал мобильные и ПК-софты (PUBG Mobile, Standoff 2, ROB RUN). Понимаю, как устроены и сами софты, и слабые места защит: это помогает и в разработке, и в тестировании, и на проверках.</p>
+        </div>
+        <div class="rarity-card r-emerald reveal">
+          <div class="staff-num">04 / Автоматизация</div>
+          <h3>Закрываю техчасть и ботов сам</h3>
+          <p>Могу с нуля поднять Telegram или Discord бота под тикеты, продажи, учёт активности или отчёты, сделать платёжную интеграцию, лицензирование или парсер логов, не перекладывая задачу на других.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">02 / Deep Breakdown</div>
+          <h2>Подробный разбор проектов</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Категории проектов">
+          <button class="filter-btn active" type="button" data-filter="all">Все <span class="filter-count">10</span></button>
+          <button class="filter-btn" type="button" data-filter="games">Читы, кряки и реверс <span class="filter-count">5</span></button>
+          <button class="filter-btn" type="button" data-filter="media">Медиа и саппорт <span class="filter-count">1</span></button>
+          <button class="filter-btn" type="button" data-filter="shop">Магазин и боты <span class="filter-count">2</span></button>
+          <button class="filter-btn" type="button" data-filter="ai">AI, джейлы и R&amp;D <span class="filter-count">1</span></button>
+          <button class="filter-btn" type="button" data-filter="infra">Веб и утилиты <span class="filter-count">1</span></button>
+        </div>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- 1. Minecraft DRG / NyxClient -->
+        <article class="rarity-card proj-card r-violet reveal" data-cat="games">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>Minecraft 1.19.2 Forge / Java 17</div>
+              <h3>DRG / NyxClient + Ed25519 сервер лицензий</h3>
+            </div>
+            <div class="proj-stat-pill">68 модулей / 5 категорий</div>
+          </div>
+
+          <p class="proj-summary">
+            Полностью собранный игровой клиент под Minecraft 1.19.2 (Forge 43.x, Java 17) со своим интерфейсом, шейдерами, профилями, автотестами и защищённой лицензионной системой с привязкой к железу.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>ClickGUI и управление:</strong> перетаскиваемые панели, поиск по модулям, бинды на любую клавишу, пресеты под режимы (legit, bedwars, skywars, rage), список друзей (боевые модули не бьют своих) и мгновенный Panic-режим по одной кнопке.</li>
+            <li><strong>Сервер лицензий (license_server.py):</strong> один Python-процесс с двумя контурами, API на aiohttp для активации из клиента и Telegram-бот на aiogram для выдачи/отзыва ключей админами. Гранты подписываются Ed25519 (key|hwid|iat|exp), в jar вшит только публичный ключ, офлайн-кеш 72 часа.</li>
+            <li><strong>Инженерная база:</strong> кастомные пост-шейдеры, сборка через Gradle, отдельные пакеты selftest и юнит-тестов (конфиги и лицензии), подробный мануал для покупателей (BUYER_GUIDE) и гайд деплоя.</li>
+          </ul>
+
+          <button class="deep-toggle" type="button" aria-expanded="false">
+            <span>Раскрыть все 68 модулей по категориям</span>
+            <span class="chev">&#9662;</span>
+          </button>
+          <div class="deep-panel">
+            <div class="deep-inner">
+              <div class="deep-box">
+                <div class="mod-grid">
+                  <div class="mod-col">
+                    <div class="mod-col-title">Combat (13)</div>
+                    <div class="mod-col-body">Aimbot, AntiFireball, AutoBlock, AutoClicker, Backtrack, BedAura, BowAimbot, Criticals, KeepSprint, Killaura, Reach, Triggerbot, WTap</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Movement (17)</div>
+                    <div class="mod-col-body">AntiVoid, Blink, Eagle, FireballJump, Flight, Freecam, InvMove, NoFall, NoSlow, NoWeb, Scaffold, Speed, Sprint, Step, TargetStrafe, Timer, Velocity</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Render (20)</div>
+                    <div class="mod-col-body">BedwarsHelper, Effects, Esp, Fullbright, Hud, Indicators, InfoHud, Interface, Keystrokes, Nametags, NoHurtCam, Radar, Search, SessionHud, SoundEsp, StatusHud, TargetHud, Tracers, Trajectories, XRay</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Player (15)</div>
+                    <div class="mod-col-body">AntiBot, AutoArmor, AutoFish, AutoGapple, AutoPot, AutoRespawn, AutoTool, AutoTotem, ChestAura, ChestStealer, FastBreak, FastPlace, InvManager, Nuker, TeamCheck</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Misc (3)</div>
+                    <div class="mod-col-body">AutoGG, ItemAlerts, NameProtect + локальные чат-команды (/drg key, /drg status), которые не уходят на сервер</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="shots single">
+            <button class="shot-btn shot-trigger" type="button" data-src="assets/drg-clickgui.png" data-caption="DRG / NyxClient (Minecraft 1.19.2 Forge): интерфейс ClickGUI, категории и профили">
+              <img src="assets/drg-clickgui.png" alt="DRG Client ClickGUI" loading="lazy" decoding="async">
+              <span class="shot-cap"><span>ClickGUI: категории, бинды, поиск и пресеты</span><span>Открыть</span></span>
+            </button>
+          </div>
+
+          <div class="tags">
+            <span class="tag">Java 17</span>
+            <span class="tag">Forge 1.19.2</span>
+            <span class="tag">Mixins</span>
+            <span class="tag">Gradle</span>
+            <span class="tag">GLSL Shaders</span>
+            <span class="tag">Ed25519 HWID</span>
+            <span class="tag">aiohttp + aiogram</span>
+          </div>
+        </article>
+
+        <!-- 2. CS2 NYX Precision / NYX Studio -->
+        <article class="rarity-card proj-card r-gold reveal" data-cat="games">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>CS2 / C++20 / Windows</div>
+              <h3>NYX Studio &amp; NYX Precision (линейка R4.2 - R4.19)</h3>
+            </div>
+            <div class="proj-stat-pill">60+ модулей / 130+ тестов</div>
+          </div>
+
+          <p class="proj-summary">
+            Крупная C++20 экосистема под CS2 с собственной графической оболочкой, движком проверки видимости, геометрией карт, радар-модулем и жёстким инженерным контролем качества между релизами.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>Модульная C++ архитектура (60+ заголовков):</strong> разделённые слои чтения состояния игры, анализа геометрии и динамических препятствий (world_collision, dynamic_collision, scene_cache), баллистики, костных точек, нативного радара, Studio UI и асинхронной атомарной записи конфигов.</li>
+            <li><strong>Покрытие автотестами (130+ тестовых файлов на C++ и Python):</strong> проверка коллизий, таймеров C4, отслеживания скорости и истории целей, стабильности оверлея, восстановления воркеров, схем JSON-конфигов и переходов между картами.</li>
+            <li><strong>Офлайн-аудит и диагностика ревизий:</strong> отдельные стенды сравнения релизов (R4.14 vs R4.18 vs R4.19) с изолированными диагностическими пробами, логами воспроизведения багов и фиксацией приоритетов (P1/P2) до релиза.</li>
+          </ul>
+
+          <button class="deep-toggle" type="button" aria-expanded="false">
+            <span>Раскрыть структуру модулей и тестов</span>
+            <span class="chev">&#9662;</span>
+          </button>
+          <div class="deep-panel">
+            <div class="deep-inner">
+              <div class="deep-box">
+                <div class="mod-grid">
+                  <div class="mod-col">
+                    <div class="mod-col-title">Core &amp; Geometry</div>
+                    <div class="mod-col-body">game_reader, game_session, world_collision, dynamic_collision, scene_cache, model_geometry, bone_points, ballistic_bounds, weapon_state, target_history</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">UI &amp; Rendering</div>
+                    <div class="mod-col-body">overlay_core, overlay_window, overlay_layout, native_radar, studio_ui, studio_theme, studio_window, visual_feed, visual_snapshot, hitmarker_state, preview_loader</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Reliability &amp; Configs</div>
+                    <div class="mod-col-body">profile_library, strict_json, locked_json_file, atomic_file, async_config_writer, worker_recovery, commit_evidence, decision_evidence, output_guard</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Offline QA &amp; Probes</div>
+                    <div class="mod-col-body">bomb_probe, collision_probe, trace_probe, target_detail_consistency_tests, overlay_recovery_tests, dynamic_collision_tests, test_offsets_14190/14192</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tags">
+            <span class="tag">C++20</span>
+            <span class="tag">Win32 / DirectX</span>
+            <span class="tag">Geometry &amp; Collision</span>
+            <span class="tag">JSON Schema</span>
+            <span class="tag">C++ &amp; Python Tests</span>
+            <span class="tag">Offline QA Audit</span>
+          </div>
+        </article>
+
+        <!-- 3. ROB RUN RRTool / RobRunPort / FFLoader / Spoofer -->
+        <article class="rarity-card proj-card r-cyan reveal" data-cat="games">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>ROB RUN / C++ / C / WebView2</div>
+              <h3>RRTool / RobRunPort, свой спуфер и FFLoader</h3>
+            </div>
+            <div class="proj-stat-pill">Overlay + Spoofer + Loader</div>
+          </div>
+
+          <p class="proj-summary">
+            Полный стек под ROB RUN на Windows: внешний C/C++ оверлей с рендерингом 3D-проекций и скелетов, гибридное меню на HTML через WebView-мост, собственный рабочий user-mode спуфер, брендированный лоадер и автоматический аудит оффсетов.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>Оверлей и рендер (2_src_port):</strong> RobRunPort.exe и RobRunAIO.exe, отдельный модуль GPU-рендеринга (gpu.cpp), многопоточные снепшоты камеры и игроков (RR_PLAYER, RR_CAMERA), 3D-проекция и скелетная анимация.</li>
+            <li><strong>Гибридное меню на HTML/WebView:</strong> связка menu.html + menu_webview.cpp + menu_bridge.h поверх нативного C++ движка с сохранением профилей (.rrcfg).</li>
+            <li><strong>Свой рабочий спуфер под ROB RUN:</strong> автоматическая ротация локальных идентификаторов Windows, серийников дисков, имени ПК, MAC-адресов и очистка следов перед новой сессией.</li>
+            <li><strong>Лоадер и аудит оффсетов:</strong> брендированный FFLoader.exe со встроенными шрифтами и ресурсами, плюс Python-скрипты генерации и аудита Unity-оффсетов (gen_offsets.py, sdk_offsets.py, audit_unityentry_offsets.py, unity_gom_scan.py).</li>
+          </ul>
+
+          <div class="shots single">
+            <button class="shot-btn shot-trigger" type="button" data-src="assets/ffloader.png" data-caption="FFLoader: собственный брендированный Windows-лоадер под ROB RUN">
+              <img src="assets/ffloader.png" alt="FFLoader UI" loading="lazy" decoding="async">
+              <span class="shot-cap"><span>FFLoader: интерфейс Windows-лоадера под ROB RUN</span><span>Открыть</span></span>
+            </button>
+          </div>
+
+          <div class="tags">
+            <span class="tag">C / C++</span>
+            <span class="tag">WebView2 Bridge</span>
+            <span class="tag">GPU Overlay</span>
+            <span class="tag">ROB RUN Spoofer</span>
+            <span class="tag">Win32 Loader</span>
+            <span class="tag">Python Offset Audit</span>
+          </div>
+        </article>
+
+        <!-- 3b. Reverse Engineering, Cracks & Loaders (PUBG Mobile, Infernal Loader, Standoff 2) -->
+        <article class="rarity-card proj-card r-violet reveal" data-cat="games">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>Reverse Engineering / APK / Windows PE</div>
+              <h3>Реверс, кряки и разбор лоадеров (PUBG Mobile, Infernal Loader, Standoff 2)</h3>
+            </div>
+            <div class="proj-stat-pill">Android + PC Reversing</div>
+          </div>
+
+          <p class="proj-summary">
+            Большая практика по реверсу, снятию проверок и крякам мобильных и ПК-лоадеров. Выкладывал рабочие кряки и разборы в свой Telegram-канал, параллельно набив руку на анализе защит авторизации, сертификатов, APK/ELF и бинарников.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>PUBG Mobile (Android ARM64 / APK):</strong> разбор и кряки мобильных лоадеров и защит авторизации, включая Venus Hax (полный многоэтапный тех. отчёт v1-v6, трассировка logcat и скрипты патчинга), ZMod 4.5, KingMod и ZoloCheat.</li>
+            <li><strong>Infernal Loader (ROB RUN / Windows):</strong> полный разбор лоадера и перенос в собственный рабочий офлайн-контур (локальный эмулятор сервера и прокси, сертификат, патчер, проверка ассетов, запуск в один клик и логирование сессий).</li>
+            <li><strong>Standoff 2 и другие лоадеры:</strong> разбор и патчинг Zenin (история оффсетов, дампы, разбор ELF/DEX), Neptunium, Nuar, распаковка и патчинг Electron ASAR и бинарный diff.</li>
+            <li><strong>Обратная польза для своих проектов:</strong> когда сам много раз разбирал чужие лоадеры и кряки, на этапе проектирования сразу видишь дыры в авторизации, HWID-привязке и защите сборок.</li>
+          </ul>
+
+          <button class="deep-toggle" type="button" aria-expanded="false">
+            <span>Раскрыть список направлений и разобранных целей</span>
+            <span class="chev">&#9662;</span>
+          </button>
+          <div class="deep-panel">
+            <div class="deep-inner">
+              <div class="deep-box">
+                <div class="mod-grid">
+                  <div class="mod-col">
+                    <div class="mod-col-title">PUBG Mobile (Android)</div>
+                    <div class="mod-col-body">Venus Hax (патчинг + тех. отчёты v1-v6 + logcat), ZMod 4.5, KingMod Loader, ZoloCheat Loader</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">PC Loaders &amp; Offline Rig</div>
+                    <div class="mod-col-body">Infernal Loader (офлайн-контур: прокси, эмулятор сервера, сертификат, патчер, мониторинг сессий), Electron ASAR патчинг</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Standoff 2 &amp; Mobile RE</div>
+                    <div class="mod-col-body">Zenin (оффсеты, дампы, ресурсы), Neptunium Loader, Nuar, разбор DEX / Smali / ARM64 ELF</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Релизы и аудитория</div>
+                    <div class="mod-col-body">Публикация рабочих кряков, сборок и инструкций по установке в своём Telegram-канале с трафиком с видео</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tags">
+            <span class="tag">PUBG Mobile RE</span>
+            <span class="tag">Infernal Loader</span>
+            <span class="tag">APK / DEX / ELF</span>
+            <span class="tag">Auth &amp; License Analysis</span>
+            <span class="tag">Offline Emulation</span>
+            <span class="tag">Binary Patching</span>
+          </div>
+        </article>
+
+        <!-- 4. Standoff 2 & Dota 2 -->
+        <article class="rarity-card proj-card r-blue reveal" data-cat="games">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>Android ARM64 / Unity / Source 2</div>
+              <h3>Standoff 2 (Zeekrov Extended + APK Review) и Dota 2 (nyx-dota)</h3>
+            </div>
+            <div class="proj-stat-pill">Mobile RE + Schema Pipeline</div>
+          </div>
+
+          <p class="proj-summary">
+            Опыт работы не только с Windows-играми, но и с мобильными Unity/ARM64 сборками на Android, статическим реверсом APK/ELF и разбором схем Source 2 в Dota 2.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>Zeekrov Extended (Standoff 2, Android / Unity):</strong> сборка APK со встроенным ARM64-модулем и Java-мостом в очередь Unity (Bridge.java, AimLogic.java, UnityPlayerActivity.java), подготовка OBB, CMake/Python пайплайн сборки с фиксацией хешей в build-lock.json и подробным разбором причин отказов авторизации.</li>
+            <li><strong>APK Static Review (apk-ui-review):</strong> собственный инструмент разбора APK на Python: инвентаризация всех файлов по SHA-256 и CRC32, извлечение строк DEX/JADX/apktool, анализ ELF-секций и таблиц символов, автопоиск шрифтов (FreeType/Pillow) и PNG-ресурсов со сводным контакт-листом.</li>
+            <li><strong>Nyx Dota (Dota 2):</strong> пайплайн снятия и анализа схем и глобальных структур (dump_schema.py, inspect_globals.py, observe_heroes.py, read_only.py) с записью выборок героев, сетевых координат и тумана войны в JSONL.</li>
+          </ul>
+
+          <div class="tags">
+            <span class="tag">Android / APK</span>
+            <span class="tag">ARM64 ELF</span>
+            <span class="tag">Unity / DEX</span>
+            <span class="tag">CMake</span>
+            <span class="tag">JADX / apktool</span>
+            <span class="tag">Dota 2 Schema</span>
+            <span class="tag">Python</span>
+          </div>
+        </article>
+
+        <!-- 4b. Media, Traffic & Support Experience -->
+        <article class="rarity-card proj-card r-emerald reveal" data-cat="media">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>Медиа / Трафик / Саппорт</div>
+              <h3>Свой канал по Standoff 2 (100K просмотров) и саппорт Norki</h3>
+            </div>
+            <div class="proj-stat-pill">100K+ просмотров / Live Support</div>
+          </div>
+
+          <p class="proj-summary">
+            Работал не только с кодом, но и с медиа, трафиком и живым саппортом пользователей. Понимаю аудиторию, знаю, какой контент набирает просмотры и как переводить зрителей в ТГ и продажи.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>Свой канал по Standoff 2 (читы и софты):</strong> снимал и пиарил софты, переводил трафик с роликов прямо в свой Telegram-канал. Лучший ролик набрал 100K просмотров.</li>
+            <li><strong>Саппорт в софте от Norki:</strong> вёл поддержку пользователей, помогал с запуском, ошибками и вопросами по софту, разбирал поток тикетов.</li>
+            <li><strong>Игровой бэкграунд:</strong> много играл на софтах в Standoff 2, в том числе играл против команды Джентльмена. Хорошо понимаю аудиторию, конфликты в чатах и запросы игроков.</li>
+          </ul>
+
+          <div class="tags">
+            <span class="tag">Standoff 2 Media</span>
+            <span class="tag">100K+ Views</span>
+            <span class="tag">TG Traffic Funnel</span>
+            <span class="tag">Norki Support</span>
+            <span class="tag">Community &amp; PR</span>
+          </div>
+        </article>
+
+        <!-- 5. Pulsarov Store / Lore AI -->
+        <article class="rarity-card proj-card r-violet reveal" data-cat="shop">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>Свой бизнес-проект / Full-Cycle</div>
+              <h3>Pulsarov Store &amp; Lore AI (магазин, API-шлюз, FunPay)</h3>
+            </div>
+            <div class="proj-stat-pill">Gateway + Mini App + FunPay</div>
+          </div>
+
+          <p class="proj-summary">
+            Поднял собственный цифровой магазин под ключ: свой высокоточный API-шлюз с биллингом, Telegram-бот с Mini App, партнёрский B2B API, автономного демона под FunPay, фирменный визуал и поддержку покупателей. Сейчас продажи закрыл, но весь код и архитектура рабочие.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>Lore Provider Gateway (provider-gateway):</strong> FastAPI + SQLite WAL, поддержка OpenAI и Anthropic протоколов (protocols.py 104 КБ, proxy.py 102 КБ, admin.py 49 КБ), выдача и ротация ключей, квоты (токены, RPM/TPM, IP/CIDR, сроки), точный учёт в нанодолларах с атомарным резервом, Idempotency-Key, кабинет баланса и 15 файлов автотестов на pytest.</li>
+            <li><strong>Telegram-магазин + Mini App (keyshop-bot):</strong> каталог на 16+ позиций, промокоды, рефералка (10%), шифрование склада ключей (cryptography.Fernet), оптовый B2B API и 3 платёжных метода: Telegram Stars (XTR), СБП/карты через Platega и CryptoBot с проверкой HMAC-SHA256 вебхуков.</li>
+            <li><strong>Автономный FunPay-движок (funpay_sync.py, 116 КБ):</strong> автосинхронизация лотов, автопополнение наличия, автовыдача в чат, автоподнятие по играм и автоматические бонусы за отзывы.</li>
+          </ul>
+
+          <div class="shots">
+            <button class="shot-btn shot-trigger" type="button" data-src="assets/lore-ai.jpg" data-caption="Lore AI: фирменная эмблема и визуальный стиль витрины">
+              <img src="assets/lore-ai.jpg" alt="Lore AI Brand" loading="lazy" decoding="async">
+              <span class="shot-cap"><span>Брендинг и эмблема Lore AI</span><span>Открыть</span></span>
+            </button>
+            <button class="shot-btn shot-trigger" type="button" data-src="assets/prism-cube.jpg" data-caption="Lore AI: 3D-призма для оформления магазина и профилей">
+              <img src="assets/prism-cube.jpg" alt="Lore AI Prism Icon" loading="lazy" decoding="async">
+              <span class="shot-cap"><span>Графика призмы для витрины</span><span>Открыть</span></span>
+            </button>
+          </div>
+
+          <div class="tags">
+            <span class="tag">Python 3.11+</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">SQLite WAL</span>
+            <span class="tag">aiogram 3</span>
+            <span class="tag">Telegram Mini App</span>
+            <span class="tag">Fernet</span>
+            <span class="tag">HMAC Webhooks</span>
+            <span class="tag">FunPay Automation</span>
+          </div>
+        </article>
+
+        <!-- 6. LLM Red-Teaming, Personal Jailbreaks & Active R&D -->
+        <article class="rarity-card proj-card r-gold reveal" data-cat="ai">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>AI Engineering / Red-Teaming / В разработке</div>
+              <h3>Личные джейлбрейки, аудит LLM и текущие R&amp;D проекты</h3>
+            </div>
+            <div class="proj-stat-pill">8+ семейств LLM / A/B Evals</div>
+          </div>
+
+          <p class="proj-summary">
+            Отдельное направление, которым занимаюсь постоянно: системный промпт-инжиниринг, свои личные джейлбрейк-паки и аудит поведения топовых языковых моделей, плюс автоматизированные стенды для их проверки и сравнения.
+          </p>
+
+          <ul class="fact-list">
+            <li><strong>Свои личные джейлы и системные профили:</strong> рабочие наработки под основные линейки моделей, которые реально проверял на живых прогонах (Gemini Neon/Carbon/Hydrogen/Argon, Gemma, GPT, Claude, Grok, DeepSeek, Qwen, GLM, Kimi), плюс гибридные профили под агентские IDE и CLI (OpenCode, Cursor, Antigravity, Qoder, Manus).</li>
+            <li><strong>Свои стенды A/B-тестирования и аудита (gemini-jail-audit, jail-vnext-candidates, bench_intel, ai-real-task-audit):</strong> волновые A/B-прогоны ревизий, матрицы ошибок, сравнение бенчмарков и автоматическая проверка устойчивости системных промптов и агентских инструментов.</li>
+            <li><strong>Что сейчас в разработке (R&amp;D):</strong> новые поколения универсальных и кросс-модельных системных профилей (линейка vNext под US/CN модели), свои шлюзы и оркестрация для агентских сред, а также развитие внутренних инструментов тестирования игровых билдов и оверлеев.</li>
+          </ul>
+
+          <button class="deep-toggle" type="button" aria-expanded="false">
+            <span>Раскрыть охват моделей и тестовых стендов</span>
+            <span class="chev">&#9662;</span>
+          </button>
+          <div class="deep-panel">
+            <div class="deep-inner">
+              <div class="deep-box">
+                <div class="mod-grid">
+                  <div class="mod-col">
+                    <div class="mod-col-title">US / Frontier LLM</div>
+                    <div class="mod-col-body">Gemini (Neon, Carbon, Hydrogen, Argon), Gemma, OpenAI GPT-серии, Anthropic Claude, xAI Grok</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">CN / Open-Weight LLM</div>
+                    <div class="mod-col-body">DeepSeek, Qwen, GLM, Kimi + кросс-модельные универсальные промпт-архитектуры</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Агентские IDE и контуры</div>
+                    <div class="mod-col-body">OpenCode, Cursor, Antigravity, Qoder, Manus + собственные локальные мосты, шлюзы и харнессы</div>
+                  </div>
+                  <div class="mod-col">
+                    <div class="mod-col-title">Аудит и R&amp;D</div>
+                    <div class="mod-col-body">Волновые A/B-бенчмарки (vNext), error-матрицы, регрессионные прогоны на реальных кодовых задачах</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tags">
+            <span class="tag">LLM Red-Teaming</span>
+            <span class="tag">Prompt Architecture</span>
+            <span class="tag">Personal Jailbreaks</span>
+            <span class="tag">A/B Evals</span>
+            <span class="tag">Agent Harnesses</span>
+            <span class="tag">Active R&amp;D</span>
+          </div>
+        </article>
+
+        <!-- 9. Bots, Admin Panels & Backend -->
+        <article class="rarity-card proj-card r-emerald reveal" data-cat="shop">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>Боты / Админки / Бэкенд</div>
+              <h3>Telegram-боты, веб-панели управления и REST API</h3>
+            </div>
+            <div class="proj-stat-pill">SQLite &rarr; PostgreSQL</div>
+          </div>
+
+          <ul class="fact-list">
+            <li><strong>Игровой Telegram-бот с веб-админкой (casino-bot, ~200 КБ):</strong> экономика, дуэли, ачивки, ежедневные бонусы, транзакционная защита промокодов от гонок (BEGIN IMMEDIATE / FOR UPDATE), дедупликация update_id при нестабильной сети, отдельный Admin API + HTML-панель (67 КБ), скрипт миграции с SQLite на PostgreSQL и systemd-юниты.</li>
+            <li><strong>Бизнес-бот записи и заказов (KworkBot):</strong> шаблон под малый бизнес на aiogram 3 + SQLite с FSM-состояниями, слотами услуг, корзиной заказов и уведомлениями владельцу.</li>
+            <li><strong>ИИ-бот агент (dartik-bot):</strong> Telegram-бот с инструментами, базой состояния в SQLite и деплоем в Docker / Fly.io.</li>
+            <li><strong>Flask Tasks API:</strong> чистый REST API с полным CRUD, SQLAlchemy ORM, валидацией через Marshmallow, пагинацией, фильтрами и покрытием на pytest.</li>
+          </ul>
+
+          <div class="tags">
+            <span class="tag">aiogram 3</span>
+            <span class="tag">python-telegram-bot</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Flask + SQLAlchemy</span>
+            <span class="tag">Docker / Fly.io</span>
+            <span class="tag">systemd</span>
+          </div>
+        </article>
+
+        <!-- 10. Web, Network & Utilities -->
+        <article class="rarity-card proj-card r-cyan reveal" data-cat="infra">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-rarity"><span class="proj-rarity-dot"></span>Веб / Сети / Инфраструктура</div>
+              <h3>Веб-витрины, Chrome-расширение, прокси и утилиты</h3>
+            </div>
+            <div class="proj-stat-pill">Web + Net + DevOps</div>
+          </div>
+
+          <ul class="fact-list">
+            <li><strong>Веб-витрины каталогов ("ШАХ &amp; ДАМА", "ТАВР"):</strong> адаптивные сайты-витрины на HTML/CSS/JS с тёмной эстетикой, карточками товаров, контакт-листами и плавным скроллом.</li>
+            <li><strong>ARTEX Traffic Capture:</strong> расширение для Chrome (Manifest V3) с использованием debugger/tabs API для захвата сетевого трафика активной вкладки.</li>
+            <li><strong>Сеть, мосты и деплой:</strong> локальный TLS 1.3 релей под Windows 10 (mpn-relay), OpenAI/Anthropic шлюз и Slack-мост (zo2api-opencode-gateway, junior-slack-bridge), набор для разворачивания и харденинга сервисов на VPS в Docker + Nginx (opsec-toolkit).</li>
+            <li><strong>Аналитика и локальные утилиты:</strong> аудит Telegram-сообществ с тестами и отчётом (tg-work-audit), парсеры (tg_parser), скрипт проверки и минта Web3-контрактов (nft-sniper), Windows-утилиты (file-privacy-toggle, настройка XInput-геймпадов и PowerShell-лаунчеры).</li>
+          </ul>
+
+          <div class="tags">
+            <span class="tag">HTML / CSS / JS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Chrome MV3</span>
+            <span class="tag">TLS / HTTP Proxy</span>
+            <span class="tag">Docker / Nginx</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">Telethon</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">03 / Tech Stack</div>
+          <h2>Инструменты, с которыми работаю руками</h2>
+        </div>
+      </div>
+
+      <div class="stack-grid">
+        <div class="rarity-card r-violet reveal">
+          <div class="staff-num">Языки</div>
+          <h3>Python, C++ / C, Java 17, JavaScript, SQL, PowerShell</h3>
+          <p>Пишу как нативный софт и игровые моды, так и асинхронные бэкенды, ботов и веб-интерфейсы.</p>
+        </div>
+        <div class="rarity-card r-gold reveal">
+          <div class="staff-num">Игры и реверс</div>
+          <h3>Minecraft Forge, C++ Overlays, WebView2, Android APK/ELF, Unity/DEX</h3>
+          <p>Понимаю архитектуру клиентов, лицензирования, оффсетов, коллизий, рендеринга и античит-проверок.</p>
+        </div>
+        <div class="rarity-card r-cyan reveal">
+          <div class="staff-num">Бэкенд и коммерция</div>
+          <h3>FastAPI, Flask, aiogram 3, SQLite WAL, PostgreSQL, Mini Apps, FunPay</h3>
+          <p>Платёжные шлюзы, HMAC-вебхуки, транзакционный учёт, защита от гонок и веб-админки.</p>
+        </div>
+        <div class="rarity-card r-emerald reveal">
+          <div class="staff-num">Инфраструктура и тесты</div>
+          <h3>Git, Docker, Nginx, Linux/VPS, systemd, pytest, Gradle, CMake</h3>
+          <p>Умею не просто написать код, но и покрыть тестами, задеплоить, написать понятный гайд и поддерживать.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="reveal in">
+      <div class="contact-hub">
+        <div class="sec-kicker">04 / Direct Link</div>
+        <h2>Связаться в Telegram</h2>
+        <p>
+          Нажми на любой тег ниже, сразу откроется чат в Telegram. Если нужны дополнительные скриншоты, демонстрация кода или короткий созвон, я на связи.
+        </p>
+
+        <div class="tg-cards">
+          <div class="tg-card">
+            <a href="https://t.me/unprotocol" target="_blank" rel="noopener">
+              <div class="tg-card-top">
+                <span>Основной</span>
+              </div>
+              <div class="tg-card-handle">
+                <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9l3.2-14.8zM9.2 13.1l9.2-5.8-7.4 7.3-.3 3.1-1.3-4.1-.2-.5z"/></svg>
+                @unprotocol
+              </div>
+            </a>
+            <div class="tg-card-foot">
+              <a class="tg-card-action" href="https://t.me/unprotocol" target="_blank" rel="noopener">Telegram &rarr;</a>
+              <button class="copy-mini" type="button" data-copy="@unprotocol">Копировать</button>
+            </div>
+          </div>
+
+          <div class="tg-card">
+            <a href="https://t.me/botnetkid" target="_blank" rel="noopener">
+              <div class="tg-card-top">
+                <span>Резерв</span>
+              </div>
+              <div class="tg-card-handle">
+                <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9l3.2-14.8zM9.2 13.1l9.2-5.8-7.4 7.3-.3 3.1-1.3-4.1-.2-.5z"/></svg>
+                @botnetkid
+              </div>
+            </a>
+            <div class="tg-card-foot">
+              <a class="tg-card-action" href="https://t.me/botnetkid" target="_blank" rel="noopener">Telegram &rarr;</a>
+              <button class="copy-mini" type="button" data-copy="@botnetkid">Копировать</button>
+            </div>
+          </div>
+
+          <div class="tg-card">
+            <a href="https://t.me/unitedcigar" target="_blank" rel="noopener">
+              <div class="tg-card-top">
+                <span>Резерв</span>
+              </div>
+              <div class="tg-card-handle">
+                <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.9-2.2-2-1.7L2.6 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9l3.2-14.8zM9.2 13.1l9.2-5.8-7.4 7.3-.3 3.1-1.3-4.1-.2-.5z"/></svg>
+                @unitedcigar
+              </div>
+            </a>
+            <div class="tg-card-foot">
+              <a class="tg-card-action" href="https://t.me/unitedcigar" target="_blank" rel="noopener">Telegram &rarr;</a>
+              <button class="copy-mini" type="button" data-copy="@unitedcigar">Копировать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Все перечисленные проекты реальные, собраны на практике.</span>
+      <span>unprotocol / 2026</span>
+    </footer>
+  </main>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Наверх">&uarr;</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрыть">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+      <div class="lightbox-cap" id="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <script>
+    /* 1. Scroll progress bar, back-to-top, active nav, and fail-safe reveal */
+    const scrollBar = document.getElementById("scroll-bar");
+    const toTopBtn = document.getElementById("to-top");
+    const navLinks = [...document.querySelectorAll(".nav-link")];
+    const trackedSections = ["skills", "projects", "stack", "contacts"]
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    function revealVisible() {
+      const vh = window.innerHeight || 900;
+      document.querySelectorAll(".reveal:not(.in)").forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh + 120) el.classList.add("in");
+      });
+    }
+
+    function onScroll() {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      const pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+      scrollBar.style.width = pct.toFixed(2) + "%";
+      toTopBtn.classList.toggle("show", h.scrollTop > 520);
+      revealVisible();
+
+      let currentId = "";
+      for (const sec of trackedSections) {
+        if (sec.getBoundingClientRect().top <= 160) currentId = sec.id;
+      }
+      navLinks.forEach((a) => {
+        a.classList.toggle("active", a.getAttribute("href") === "#" + currentId);
+      });
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("hashchange", () => setTimeout(revealVisible, 60));
+    toTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    /* 2. Reveal on scroll */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.01, rootMargin: "120px 0px 120px 0px" });
+    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    revealVisible();
+
+    /* Copy handle with toast */
+    const toast = document.getElementById("toast");
+    let toastTimer = 0;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 1900);
+    }
+    function copyTextFallback(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (_) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    document.querySelectorAll(".copy-mini").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = btn.dataset.copy || "";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(val)
+            .then(() => showToast("Скопировано: " + val))
+            .catch(() => showToast(copyTextFallback(val) ? "Скопировано: " + val : val));
+        } else {
+          showToast(copyTextFallback(val) ? "Скопировано: " + val : val);
+        }
+      });
+    });
+
+    /* 3. Animated metric counters */
+    document.querySelectorAll("[data-count]").forEach((el) => {
+      const target = Number(el.dataset.count) || 0;
+      const suffix = el.dataset.suffix || "";
+      const dur = 900;
+      const start = performance.now();
+      function tick(now) {
+        const p = Math.min(1, (now - start) / dur);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased) + suffix;
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+
+    /* 4. Cursor spotlight on rarity cards */
+    document.querySelectorAll(".rarity-card").forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+      });
+    });
+
+    /* 5. Interactive 3D tilt on hero prism card */
+    const heroPrism = document.getElementById("hero-prism");
+    if (heroPrism && window.matchMedia("(pointer: fine)").matches) {
+      heroPrism.addEventListener("mousemove", (e) => {
+        const r = heroPrism.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width;
+        const y = (e.clientY - r.top) / r.height;
+        const rx = (0.5 - y) * 10;
+        const ry = (x - 0.5) * 12;
+        heroPrism.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        heroPrism.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+        heroPrism.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+      });
+      heroPrism.addEventListener("mouseleave", () => {
+        heroPrism.style.transform = "rotateX(0deg) rotateY(0deg)";
+      });
+    }
+
+    /* 6. Category filter */
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const projCards = document.querySelectorAll(".proj-card");
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const cat = btn.dataset.filter;
+        projCards.forEach((c) => {
+          const ok = cat === "all" || c.dataset.cat === cat;
+          c.classList.toggle("hidden", !ok);
+          c.classList.remove("pop");
+          if (ok) {
+            c.classList.add("in");
+            void c.offsetWidth;
+            c.classList.add("pop");
+          }
+        });
+      });
+    });
+
+    /* 7. Expandable deep-dive technical drawers */
+    document.querySelectorAll(".deep-toggle").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const panel = btn.nextElementSibling;
+        const open = btn.getAttribute("aria-expanded") === "true";
+        btn.setAttribute("aria-expanded", String(!open));
+        panel.classList.toggle("open", !open);
+      });
+    });
+
+    /* 8. Full-screen image lightbox */
+    const lightbox = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lightbox-img");
+    const lbCap = document.getElementById("lightbox-cap");
+    const lbClose = document.getElementById("lightbox-close");
+    function openLb(el) {
+      lbImg.src = el.dataset.src;
+      lbImg.alt = el.dataset.caption || "";
+      lbCap.textContent = el.dataset.caption || "";
+      lightbox.classList.add("open");
+    }
+    document.querySelectorAll(".shot-trigger").forEach((el) => {
+      el.addEventListener("click", () => openLb(el));
+      if (el.tagName !== "BUTTON") {
+        el.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openLb(el);
+          }
+        });
+      }
+    });
+    function closeLb() {
+      lightbox.classList.remove("open");
+      lbImg.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==";
+    }
+    lightbox.addEventListener("click", closeLb);
+    if (lbClose) lbClose.addEventListener("click", (e) => { e.stopPropagation(); closeLb(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLb();
+    });
+
+    /* 9. Subtle interactive Obsidian Prism particle constellation */
+    const canvas = document.getElementById("aurora-canvas");
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (canvas && !reduced) {
+      const ctx = canvas.getContext("2d");
+      let w = 0, h = 0, nodes = [], mouse = { x: -9999, y: -9999 };
+      const colors = ["rgba(166,120,255,", "rgba(56,206,255,", "rgba(220,212,255,"];
+
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        const count = Math.min(44, Math.max(20, Math.floor((w * h) / 34000)));
+        nodes = Array.from({ length: count }, (_, i) => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.26,
+          vy: (Math.random() - 0.5) * 0.26,
+          r: 0.9 + Math.random() * 1.1,
+          c: colors[i % colors.length]
+        }));
+      }
+
+      window.addEventListener("resize", resize, { passive: true });
+      window.addEventListener("mousemove", (e) => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+      window.addEventListener("mouseleave", () => { mouse.x = -9999; mouse.y = -9999; });
+      resize();
+
+      let raf = 0;
+      function frame() {
+        ctx.clearRect(0, 0, w, h);
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx;
+          a.y += a.vy;
+          if (a.x < 0 || a.x > w) a.vx *= -1;
+          if (a.y < 0 || a.y > h) a.vy *= -1;
+
+          const mdx = a.x - mouse.x;
+          const mdy = a.y - mouse.y;
+          const mdist = Math.hypot(mdx, mdy);
+          if (mdist < 150 && mdist > 0) {
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = "rgba(166,120,255," + ((1 - mdist / 150) * 0.22).toFixed(3) + ")";
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dist = Math.hypot(a.x - b.x, a.y - b.y);
+            if (dist < 135) {
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = "rgba(158,108,255," + ((1 - dist / 135) * 0.11).toFixed(3) + ")";
+              ctx.lineWidth = 0.8;
+              ctx.stroke();
+            }
+          }
+
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+          ctx.fillStyle = a.c + "0.62)";
+          ctx.fill();
+        }
+        raf = requestAnimationFrame(frame);
+      }
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) cancelAnimationFrame(raf);
+        else raf = requestAnimationFrame(frame);
+      });
+      raf = requestAnimationFrame(frame);
+    }
+  </script>
+</body>
+</html>
